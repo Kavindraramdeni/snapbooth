@@ -165,8 +165,8 @@ export default function HomePage() {
             <div className="text-sm text-white/70 space-y-1 md:text-right">
               <p>Built by <a href="https://github.com/Kavindraramdeni" target="_blank" rel="noreferrer" className="underline decoration-white/30 hover:text-white">Kavindra Ramdeni</a></p>
               <div className="flex md:justify-end gap-4">
-                <a href="https://github.com/Kavindraramdeni/photobooth_v2" target="_blank" rel="noreferrer" className="hover:text-white">GitHub Repository</a>
-                <a href="https://photobooth-v2-ten.vercel.app/" target="_blank" rel="noreferrer" className="hover:text-white">Live Deployment</a>
+                <a href="https://github.com/Kavindraramdeni/snapbooth" target="_blank" rel="noreferrer" className="hover:text-white">GitHub Repository</a>
+                <a href="https://snapboothai.vercel.app/" target="_blank" rel="noreferrer" className="hover:text-white">Live Deployment</a>
                 <a href="https://www.linkedin.com/in/kavindra-raj" target="_blank" rel="noreferrer" className="hover:text-white">LinkedIn</a>
               </div>
               <p className="text-xs text-white/45">© {new Date().getFullYear()} SnapBooth AI</p>
